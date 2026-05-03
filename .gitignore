@@ -1,0 +1,14 @@
+# Ignore dependency directories
+node_modules/
+
+# Ignore environment files
+.env
+*.env
+
+# Ignore package lock from nested folders if not needed
+client/package-lock.json
+server/package-lock.json
+
+# Ignore OS and editor files
+.DS_Store
+Thumbs.db
